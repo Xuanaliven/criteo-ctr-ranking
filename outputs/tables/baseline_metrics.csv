@@ -1,0 +1,7 @@
+model,val_auc,val_logloss
+LogisticRegression,0.66534,0.424307
+LogisticRegression,0.682337,0.416813
+LightGBM,0.769941,0.378245
+LightGBM,0.770072,0.378207
+LightGBM,0.770105,0.378208
+LightGBM,0.770105,0.378208

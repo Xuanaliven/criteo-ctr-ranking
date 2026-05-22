@@ -216,3 +216,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# macOS metadata
+.DS_Store
+
+# Raw data files (large binaries — download separately)
+data/raw/*.csv
+data/raw/*.gz
+data/raw/*.zip
